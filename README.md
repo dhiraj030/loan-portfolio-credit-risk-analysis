@@ -67,11 +67,11 @@ These are descriptive associations from the dataset and do not establish causati
 ## Power BI Dashboards
 
 ### 1. Portfolio Overview
-
+![Portfolio Overview](screenshots/portfolio-overview.png)
 Explores overall portfolio performance, applicant distribution, payment difficulty rates by contract type, occupation, age group and income group.
 
 ### 2. Credit Risk & Exposure Analysis
-
+![Credit Risk and Exposure Analysis](screenshots/credit-risk-exposure-analysis.png)
 Examines credit exposure and difficulty-associated exposure across income groups, age groups, gender and contract types.
 
 ## Repository Structure
