@@ -42,7 +42,7 @@ The objective is to turn raw applicant data into meaningful business insights th
 ## Key Findings
 
 | Metric / Segment | Finding |
-
+|---|---:|
 | Total applicants | 307,511 |
 | Payment difficulty cases | 24,825 |
 | Overall difficulty rate | 8.07% |
@@ -76,12 +76,12 @@ Examines credit exposure and difficulty-associated exposure across income groups
 
 ## Repository Structure
 
-
-**loan-portfolio-credit-risk-analysis/
+```text
+loan-portfolio-credit-risk-analysis/
 │
 ├── data/
 │   ├── RAW/
-│   └── PROCESSED/
+│   └── PROCESSED/          (excluded from GitHub)
 │
 ├── python/
 │   └── 01_data_understanding.ipynb
@@ -93,9 +93,11 @@ Examines credit exposure and difficulty-associated exposure across income groups
 │   └── Loan_Portfolio_Analysis.pbix
 │
 ├── screenshots/
+│   ├── portfolio-overview.png
+│   └── credit-risk-exposure-analysis.png
 │
 ├── .gitignore
-└── README.md**
+└── README.md
 
 
 The raw and prepared datasets are excluded from this public repository. The original dataset can be obtained from the Home Credit Default Risk competition on Kaggle. Refer to the dataset provider's terms before downloading or redistributing data.
